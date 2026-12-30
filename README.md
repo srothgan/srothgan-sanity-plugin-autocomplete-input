@@ -11,13 +11,14 @@ This plugin is similar to the [Autocomplete Tags Plugin](https://www.sanity.io/p
 
 **Successor to [sanity-plugin-autocomplete-input](https://github.com/LiamMartens/sanity-plugin-autocomplete-input)**  
 Original by [@LiamMartens](https://github.com/LiamMartens) (last updated 2023).  
-This maintained fork adds Sanity v4 & v5 compatibility and modern tooling.
+This maintained fork adds Sanity v4 to v7 compatibility and modern tooling.
 
 > **Note**: A PR with these changes was submitted to the original repository.  
 > If the original becomes active again, this fork may redirect users back.
 
 ## Compatibility
 
+- **v4.x:** Sanity Studio v6 & v7 (Node.js v22.12+, React 19.2+)
 - **v3.x:** Sanity Studio v4 & v5 (Node.js v20.19+, React 18 or 19)
   - Fully compatible with both Sanity v4 and v5
   - Supports React 18 (Sanity v4) and React 19 (Sanity v5)
@@ -168,10 +169,10 @@ This maintained fork includes the following enhancements:
 
 ### Updated Dependencies
 
-- **Sanity v4 & v5 Support**: Fully compatible with both Sanity Studio v4 and v5
-- **React 18 & 19 Support**: Works with React 18 (Sanity v4) and React 19 (Sanity v5)
+- **Sanity v6 & v7 Support**: Fully compatible with both Sanity Studio v6 and v7
+- **React 19 Support**: Works with React 19.2 or later, which Sanity v6 and v7 require
 - **Modern Build Tooling**: Migrated from Babel to SWC for faster builds
-- **TypeScript 5.9**: Updated to latest TypeScript with improved type safety
+- **TypeScript 6**: Updated to latest TypeScript with improved type safety
 - **Rust-based Tooling**: Using Oxfmt for formatting and Oxlint for linting
 
 ### Maintained & Active
