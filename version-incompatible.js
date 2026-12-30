@@ -9,6 +9,6 @@ module.exports = showIncompatiblePluginDialog({
   },
   sanityExchangeUrl,
   currentVersion: version,
-  latestStudioVersionSupported: 'v5',
-  minimumStudioVersionRequired: 'v4',
+  latestStudioVersionSupported: 'v7',
+  minimumStudioVersionRequired: 'v6',
 })

@@ -88,9 +88,9 @@ npm install /path/to/srothgan-sanity-plugin-autocomplete-input-x.y.z.tgz
 
 This plugin supports:
 
-- Sanity Studio v4 & v5
-- React 18 & 19
-- Node.js v18+
+- Sanity Studio v6 & v7
+- React 19.2+
+- Node.js v22.12+
 
 ## Questions?
 

@@ -33,6 +33,7 @@
     "no-warning-comments": ["warn", {"location": "anywhere", "terms": ["todo", "fixme", "xxx"]}],
     "typescript/no-explicit-any": "error",
     "react-hooks/rules-of-hooks": "error",
-    "react-hooks/exhaustive-deps": "warn"
+    "react-hooks/exhaustive-deps": "warn",
+    "react/set-state-in-effect": "warn"
   }
 }
